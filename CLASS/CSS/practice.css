@@ -1,0 +1,100 @@
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box; 
+}
+header {
+    background-color: blue;
+    padding: 1rem;
+
+}
+nav {
+    background-color: rgb(61, 59, 59);
+}
+section {
+    background-color: rgba(0, 0, 0, 0.192);
+    background-image: url(https://kodexafrica.com/new/img/kdpx3.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: ;
+    background-attachment: fixed;
+    background-blend-mode: overlay;
+    /* color: white; */
+    height: 700px;
+}
+section p {
+    padding: 3rem;
+    /* border: border-width border-style border-color ; */
+    /* border: 10px solid pink; */
+    /* border-width: 10px; */
+    /* border-color: pink; */
+    /* border-style: solid; */
+}
+section p:hover {
+    border-bottom: 2px solid black
+}
+section a {
+    background-color: brown;
+    /* color: white; */
+    color: rgba(0, 255, 255, 0.356);
+    padding: 10px;
+    border-radius: 10px;
+}
+.circle {
+    width: 500px;
+    height: 500px;
+    /*background-color: rgba(0, 0, 255, 0.322);*/
+    /* background-image: linear-gradient(direction, color1, color2); */
+    /* background-image: radial-gradient(shape, color1, color2); */
+    /* background-image: linear-gradient(to top,blue, green, yellow); */
+    background-image: radial-gradient(ellipse, red, black, pink);
+
+    border-radius: 50%;
+    box-shadow: 10px 10px 300px yellow;
+    cursor: not-allowed;
+}
+section img {
+    /* filter: grayscale(1); */
+    /* filter: invert(1); */
+    /* filter: blur(3px); */
+    filter: brightness(10%);
+}
+.unit {
+    /* background-color: chocolate; */
+    border: 3px solid rgb(9, 255, 0);
+    height: 500px;
+    width: 500px;
+    width: 100%;
+    /* height: 900px; */
+}
+
+.height {
+    width: 50%;
+    height: 400px;
+    background-color: black;
+    color: white;
+}
+.heightcalc {
+    width: 50%;
+    height: 400px;
+    background-color: black;
+    color: white;
+}
+.unit p{
+    background-color: aqua;
+}
+.unit a,
+.unit p,
+.unit input,
+.unit div {
+    background-color: yellow;
+}
+.widthcalc {
+    background-color: blueviolet;
+    /* width: 900px; */
+    width: 100%;
+    /* 638px */
+    /* height: 400px;contain;
+    object-position: bottom;
+    /*  */
+}

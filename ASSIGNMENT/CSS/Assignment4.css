@@ -1,0 +1,529 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root {
+    /* background-color */
+    --light: #ffffff;
+    --dark: #000000;
+    --cyan: #88fbfd;
+    --purple: #ff4892;
+    --black: #333333;
+
+    /* text color */
+    --text-black: #000000;
+    --text-dark: #111111;
+    --text-light: #ffffff;
+    --text-purple: #834496;
+    --text-cyan: #55f9fc;
+    --text-yellow: #fbe900;
+    --text-pink: #e2c0ec;
+}
+body {
+    overflow-x: clip;
+    width: 100vw;
+    font-family: "Open Sans", sans-serif;
+}
+
+.nav1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* padding: 1rem 2rem; */
+    /* background-color: var(--dark); */
+    /* background-color: var(--light); */
+    background-color: var(--text-dark);
+    height: 50px;
+}
+.nav2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+.nav2-logo {
+    padding-left: 15rem;
+    padding-top: 1rem;
+}
+.nav2-links {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    column-gap: 2rem;
+    padding-inline: 15rem;
+    font-family: sans-serif;
+    color: var(--black);
+}
+
+
+.section1 {
+    font-size: 2rem;
+    background-image: url(https://images01.nicepage.com/c461c07a441a5d220e8feb1a/ef047784bc6a5cf2b81a76a6/robotgradientintro2.jpg);
+    height: 95vh;
+    background-position: center;
+    /* background-size: cover; */
+    position: relative;
+}
+.section1-logo img {
+    position: absolute;
+    left: 12rem;
+    top: 8rem;
+}
+.section1 h1 {
+    color: #ffffff;
+    font-size: 6rem;
+    font-family: sans-serif;
+    padding-left: 17rem;
+    position: absolute;
+    top: 15rem;
+
+}
+
+.section1 p {
+    color: #ffffff;
+    font-size: 1.5rem;
+    font-family: sans-serif;
+    line-height: 2.5rem;
+    padding-left: 17rem;
+    position: absolute;
+    top: 30rem;
+    letter-spacing: 1px;
+
+
+}
+.section2 {
+    position: relative;
+    height: 80vh;
+}
+.section2 h2 {
+    position: absolute;
+    top: 12rem;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    font-family: sans-serif;
+    padding-left: 15rem;
+}
+.section2 h1 {
+    position: absolute;
+    top: 14rem;
+    font-size: 4rem;
+    font-weight: 600;
+    color: var(--text-purple);
+    font-family: sans-serif;
+    padding-left: 15rem;
+}
+.p {
+    background-color: #55f9fc;
+    position: absolute;
+    width: 26rem;
+    height: 1rem;
+    left: 15rem;
+}
+.section2 p {
+    position: absolute;
+    top: 19rem;
+    font-size: 1rem;
+    font-weight: 100;
+    color: #505050;
+    padding-left: 15rem;
+    font-family: sans-serif;
+    line-height: 1.5rem;
+    letter-spacing: 1px;
+}
+
+.section2-images1 {
+    position: absolute;
+    left: 70rem;
+    top: -12rem;
+}
+.section2 button {
+    position: absolute;
+    top: 32rem;
+    left: 15rem;
+    color: var(--text-cyan);
+    font-size: 1rem;
+    font-weight: 200;
+    padding: 1rem 2rem;
+    border: 2px solid var(--text-cyan);
+    background-color: var(--light);
+    cursor: pointer;
+}
+
+.section3 {
+    position: relative;
+    background-image: url(https://images01.nicepage.com/c461c07a441a5d220e8feb1a/386402209ab35bf6ac892d8d/bggradient.jpg);
+    background-size: cover;
+    height: 100vh;
+    background-position: center;
+
+}
+.section3-images1 .three {
+    position: absolute;
+    border-radius: 16rem;
+    top: -17rem;
+    left: 48rem;
+}
+.section3-images1 .one {
+    position: absolute;
+    top: -8rem;
+}
+.section3-images1 .two {
+    position: absolute;
+    top: 5rem;
+    left: 74rem;
+    z-index: 1;
+}
+
+
+.section3 p {
+    font-size: 1rem;
+    font-weight: 90;
+    color: var(--text-light);
+    font-family: sans-serif;
+    position: absolute;
+    left: 62rem;
+    line-height: 1.5rem;
+    top: 40rem;
+}
+.section3-images2{
+    /* position: absolute; */
+    /* gap: 8rem; */
+    
+    /* left: 10rem; */
+    /* top: -5rem; */
+}
+.section3-images2 .four {
+    position: absolute;
+    left: 74rem;
+    top: 16rem;
+}
+.section3-images2 .three {
+    position: absolute;
+    left: 53rem;
+    top: 19rem;
+}
+.section3-images2 .two {
+    position: absolute;
+    left: 32rem;
+    top: 6rem;
+}
+.section3-images2 .one {
+    position: absolute;
+    left: 10rem;
+    top: 20rem;
+}
+
+.section4 {
+    position: relative;
+    height: 90vh;
+    /* background-size: cover; */
+    /* background-position: center; */
+}
+.section4-content h2 {
+    position: absolute;
+    left: 15rem;
+    font-family: sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    margin-top: 5rem;
+}
+.section4-content h1 {
+    font-family: sans-serif;
+    font-size: 4rem;
+    font-weight: 600;
+    color: var(--text-purple);
+    position: absolute;
+    left: 15rem;
+    top: 7rem;
+}
+.section4-images4 {
+    position: absolute;
+    left: 71rem;
+    top: -8rem;
+}
+.section4-images1{
+    position: absolute;
+    left: 15rem;
+    top: 16rem;
+}
+.section4-images2 {
+    position: absolute;
+    left: 40rem;
+    top: 16rem;
+}
+.section4-images3 {
+    position: absolute;
+    left: 65rem;
+    top: 16rem;
+}
+.section4-images1 h2 { 
+    color: var(--text-purple);
+}
+.section4-images2 h2 {
+    color: var(--text-purple);
+}
+.section4-images3 h2 {
+    color: var(--text-purple);
+}
+.section4-images4 h2 {
+    color: var(--text-purple);
+}
+
+.section4-images {
+    display: flex;
+    /* position: absolute; */
+    /* left: 10rem; */
+    /* top: 5rem; */
+}
+.section5 {
+    position: relative;
+    height: 70vh;
+    background-image: url(https://images01.nicepage.com/c461c07a441a5d220e8feb1a/3d598ab49dfc5da483778128/bggradient4.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.section5 .section5-image {
+    position: absolute;
+    top: -8rem;
+}
+.section5 p {
+    position: absolute;
+    font-family: sans-serif;
+    color: var(--text-light);
+    top: 12rem;
+    left: 35rem;
+    line-height: 2rem;
+    letter-spacing: 2px;
+    font-size: 20px;;
+    font-weight: 100;
+}
+.section5 h1 {
+    position: absolute;
+    font-family: sans-serif;
+    color: var(--text-light);
+    left: 64rem;
+    top: 22rem;
+    font-size: 3rem;
+    font-weight: 600;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.section6 {
+    position: relative;
+    height: 100vh;
+    background-image: url(https://images01.nicepage.com/c461c07a441a5d220e8feb1a/847dd8f1352e516a8fd6ecdb/bggradient3.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.section6-images .one{
+    position: absolute;
+    top: -2rem;
+}
+.section6-images img {
+    /* width: 650px; */
+    /* height: 420px; */
+    /* margin-right: 20px; */
+}
+.section6-text h2 {
+    position: absolute;
+    left: 60rem;
+    top: 25rem;
+}
+.section6-text p {
+    position: absolute;
+    left: 60rem;
+    top: 30rem;
+    font-family: sans-serif;
+    color: var(--text-light);
+}
+
+.section7 {
+    position: relative;
+    height: 100vh;
+    background-color: #ffffff;
+}
+.section7-content {
+    /* display: flex; */
+
+}
+.section7-images .three {
+    position: absolute;
+    bottom: 20rem;
+    left: 70rem;
+}
+.section7-images .one {
+    position: absolute;
+    left: 40rem;
+}
+.section7-images .two {
+    position: absolute;
+    bottom: 25rem;
+    left: 58rem;
+    border-top-left-radius: 10px;
+    border-color: #55f9fc;
+}
+.section7-images p{
+    position: absolute;
+    left: 41rem;
+    top: 20rem;
+    font-family: sans-serif;
+    color: var(--text-dark);
+    font-size: 16px;
+    line-height: 1.5rem;
+    letter-spacing: 2px;
+    top: 42rem;
+}
+.section7-images div{
+    /* border-color: #55f9fc; */
+}
+.section7-text h2{
+    position: absolute;
+    left: 8rem;
+    /* top: 10rem; */
+}
+.section7-text h1 {
+    position: absolute;
+    left: 8rem;
+    top: 3rem;
+    font-family: sans-serif;
+    color: var(--text-purple);
+    font-size: 4rem;
+    font-weight: 600;
+}
+.section7-text h3 {
+    position: absolute;
+    left: 8rem;
+    top: 10rem;
+    font-family: sans-serif;
+    color: var(--text-purple);
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+.section7-text p {
+    position: absolute;
+    left: 8rem;
+    top: 15rem;
+    font-family: sans-serif;
+    color: var(--text-dark);
+    font-size: 1rem;
+    line-height: 1.5rem;
+    letter-spacing: 1px;
+}
+
+
+.section8 {
+    position: relative;
+    height: 70vh;
+    background-image: url(https://images01.nicepage.com/c461c07a441a5d220e8feb1a/3d598ab49dfc5da483778128/bggradient4.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.section8-images .one {
+    position: absolute;
+    left: 16rem;
+    top: -4rem;
+}
+.section8-images .two {
+    position: absolute;
+    left: 34rem;
+    top: -6rem;
+}
+.section8-images .three {
+    position: absolute;
+    left: 52rem;
+    top: -3rem;
+}
+.section8-images .four {
+    position: absolute;
+    left: 70rem;
+    top: -5rem;
+}
+.section8-images p {
+    position: absolute;
+    left: 70rem;
+    top: 17rem;
+    font-family: sans-serif;
+    color: var(--text-light);
+    font-size: 16px;
+    line-height: 1.5rem;
+    letter-spacing: 2px;
+}
+
+.section9 {
+    position: relative;
+    height: 30vh;
+    background-color: #ff4892;
+}
+.section9 .p1{
+    position: absolute;
+    left: 30rem;
+    top: 6rem;
+    font-family: sans-serif;
+    color: var(--text-light);
+    letter-spacing: 2px;
+}
+.section9 .p2{
+    position: absolute;
+    left: 37rem;
+    top: 8rem;
+    font-family: sans-serif;
+    color: var(--text-light);
+    letter-spacing: 2px;
+}
+.section10 {
+    position: relative;
+    background-color: #333333;
+    height: 15vh;
+}
+.section10 >p > span {
+    color: #e2c0ec;
+    font-family: sans-serif;
+}
+.section10 > p {
+    color: #ffffff;
+    font-family: sans-serif;
+    position: absolute;
+    left: 43rem;
+    top: 3rem;
+}
+
+ @media screen and (max-width: 576px){
+    .nav2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+.nav2-logo {
+    padding-left: 15rem;
+    padding-top: 1rem;
+}
+.nav2-links {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    column-gap: 2rem;
+    padding-inline: 15rem;
+    font-family: sans-serif;
+    color: var(--black);
+}
+ }

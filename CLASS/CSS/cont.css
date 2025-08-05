@@ -1,0 +1,139 @@
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+/* .parent > .box:pseudolasses {
+   background-color: red;
+   color: white;
+   font-weight: 900;
+   font-size: 1.5rem;
+} */
+
+/* .parent > .box:not(:last-child){
+   background-color: red;
+   color: white;
+   font-weight: 900;
+   font-size: 1.5rem;
+} */
+
+/* p{
+   font-weight: bolder;
+   font-size: 2rem;
+} */
+
+/* p::after{
+   content: "This is a pseudo-element such as AFTER";
+   font-weight: 900;
+   font-size: 3rem;
+   background-color: red;
+   color: white;
+} */
+
+/* p::before{
+   content: "This is a pseudo-element such as BEFORE";
+   font-weight: 900;
+   font-size: 3rem;
+   background-color: red;
+   color: white;
+} */
+
+/* p::first-letter{
+   font-weight: bolder;
+   font-size: 3rem;
+   color: red;
+} */
+
+/* p::selection{
+   background-color: red;
+   color: white;
+} */
+
+/* button{
+   background-color: #cc0000;
+   color: white;
+   border-width: 1px;
+   border-color: white;
+   border-style: solid;
+   padding-top: 0.5rem;
+   padding-bottom: 0.5rem;
+   padding-inline: 1rem;
+   margin: 1rem 2rem 1rem 2rem;
+   cursor: pointer;
+   border-radius: 3px;
+} */
+
+/* button:hover{
+   background-color: #cc0000a6;
+}
+button:active{
+   background-color: #cc000056;
+}
+
+.join{
+   background-color: white;
+   color: #065fd4;
+   border: 1.5px solid #065fd4;
+   padding: 0.4rem 1rem 0.4rem 1rem;
+   border-radius: 3px;
+}
+
+.joint:hover{
+   background-color: #0247a1;
+   color: white;
+}
+.joint:active{
+   background-color: white;
+}
+.tweet{
+   background-color: #1d9bf0;
+   color: white;
+   border: 1px solid #e1e8ed;
+   border-radius: 30px;
+   padding: 0.6rem 1rem 0.6rem 1rem;
+   cursor: pointer;
+}
+
+
+.tweet:hover{
+   background-color: #1a8cd8;
+   box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.391);
+} */
+
+.container {
+   display: flex;
+   background-color: #fae6cd;
+   justify-content: space-between;
+   /* align-items: center; */
+   gap: 2rem;
+}
+.logo h3{
+   align-items: center;
+   justify-content: center;
+}
+
+button {
+   /* display: flex; */
+   /* align-items: center; */
+   background-color: #eb8815;
+   color: white;
+   border: none;
+   padding: 0.5rem;
+   padding-inline: 2rem;
+   border-radius: 5px;
+   font-family: poppins, sans-serif;
+}
+
+.logo h3{
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   font-family: poppins, sans-serif;
+}
+
+.logo button {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}

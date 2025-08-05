@@ -1,0 +1,237 @@
+* ::before, ::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --color1: #1b1b1b;
+    --color2: #e68815;
+    --color3: #fae6cd;
+    --color4: #585757;
+}
+
+body{
+    background-color: white;
+}
+
+.parent {
+    margin-top: 2rem;
+    background-color: var(--color1);
+    color: whitesmoke;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    column-gap: 10rem;
+    /* padding-left: 9rem;
+    padding-right: 1rem;
+    padding-bottom: 3rem;
+    padding-top: 2rem; */
+    padding: 2rem 1rem 3rem 9rem;
+}
+
+.parent > div > img {
+    width: 250px;
+    /* height: auto; */
+    /* object-fit: cover; */
+    /* border-radius: 2rem; */
+    border-bottom-right-radius: 3rem;
+    border-top-left-radius: 3rem;
+    border-left: 1rem solid var(--color2);
+    border-top: 1rem solid var(--color2);
+    /* border: 5rem 0 0 5rem solid var(--color2); */
+}
+
+.parent1 {
+    display: flex;
+    justify-content: space-between;
+    padding: 3.5rem 3rem 5rem 3rem;
+    row-gap: 6rem;
+}
+
+.child1 {
+    background-color: var(--color3);
+    padding: 2.5rem;
+    border-radius: 1rem;
+    justify-items: center;
+}
+/* .child1-button button {
+    display: flex;
+    justify-content: center;
+} */
+.child1 > button{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--color2);
+    color: white;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+.child2 > button {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--color2);
+    color: white;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+.child3 > button {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--color2);
+    color: white;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+.child1 > h3 {
+    /* margin-block: 0.3rem; */
+    font-family: sans-serif;
+    color: var(--color1);
+    font-weight: 600;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+}
+.child1 > p {
+    margin-block: 1rem;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    color: var(--color4);
+    font-family: Arial, Helvetica, sans-serif;
+    justify-items: center;
+}
+
+.child2 {
+    background-color: var(--color3);
+    padding: 2.5rem;
+    border-radius: 1rem;
+    justify-items: center;
+}
+.child2 > h3 {
+    font-family: sans-serif;
+    color: var(--color1);
+    font-weight: 600;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.child2 > p {
+    margin-block: 1rem;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    color: var(--color4);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.child3 {
+    background-color: var(--color3);
+    padding: 2.5rem;
+    border-radius: 1rem;
+    justify-items: center;
+}
+
+.child3 > h3 {
+    /* margin-block: 0.3rem; */
+    font-family: sans-serif;
+    color: var(--color1);
+    font-weight: 600;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.child3 > p {
+    margin-block: 1rem;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    color: var(--color4);
+    font-family: Arial, Helvetica, sans-serif;
+}
+.child4 {
+    display: flex;
+    justify-content: center;
+    margin-top: 3rem;
+    margin-bottom: 2rem;
+    font-size: 1.5rem;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.child4 > h2 > span {
+    color: var(--color2);
+    font-weight: 600;
+}
+
+.child > p{
+    margin-block: 3rem;
+    margin-right: 1.5rem;
+    font-size: 20px;
+    line-height: 2rem;
+}
+
+.child > h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 950;
+    font-size: 2.5rem;
+}
+.parent2 {
+    display: flex;
+    justify-content: space-between;
+    padding-inline: 3rem 5.5rem;
+    padding-block: 3rem;
+}
+.child10 > h1{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 3rem;
+    font-weight: 900;
+    color: var(--color1);
+    line-height: 3rem;
+}
+.child10 >h1 > span{
+    color: var(--color2);
+}
+.child10 > p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.2rem;
+    line-height: 1.8rem;
+    color: var(--color4);
+    margin-block: 1.5rem;
+}
+.child10 > button{
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-inline: 2.5rem;
+    padding-block: 0.7rem;
+    background-color: var(--color2);
+    color: wheat;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.child > h2 >span{
+    color: var(--color2);
+}
+
+button{
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    /* padding: 1rem 2rem; */
+    padding-inline: 2.5rem;
+    padding-block: 0.7rem;
+    background-color: var(--color2);
+    color: wheat;
+    border-radius: 8px;
+    border: 1px solid var(--color1);
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+button:hover{
+    background-color: var(--color1);
+    color: white;
+}

@@ -1,0 +1,96 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root {
+    --my-orange-color: rgb(196, 26, 26);
+    --mysecondcolor: rgb(138, 47, 138);
+}
+
+
+
+
+
+/*Element selector*/
+/* h1 {
+    background-color: var;
+    color: brown;
+    border: 2px solid green;
+    margin-bottom: 30px
+}
+
+
+/* class selector */
+.similar {
+    background-color: black;
+    color: blue;
+}
+.word {
+    color: brown;
+}
+.bt {
+    padding: 1rem;
+}
+.bt-login {
+    background-color: green;
+    color: aliceblue;
+}
+.bt-register {
+    background-color: blueviolet;
+    color: crimson;
+}
+#similar-h1 {
+    background-color: chartreuse;
+}
+.group {
+    border: 1px dashed brown;
+}
+/* Descedent combinator */
+/* .group {
+background-color: crimson;
+color: white; 
+}*/
+/* child combinator */
+.group >p {
+    background-color: crimson;
+    color: white;
+}
+
+/* Pseudo classes */
+.pseudo {
+    margin: 4rem;
+}
+.pseudo a {
+    color: white;
+    padding: 10px;
+    border-radius: 50%;
+}
+
+.pseudo a:active {
+    background-color: greenyellow;
+}
+.pseudo input {
+    border: 2px solid yellow;
+}
+.pseudo input:disabled {
+    border: 10px solid var(--my-orange-color);
+    padding: 30px;
+    cursor: not-allowed;
+}
+body {
+    margin: 5rem;
+}
+
+/* :root */
+.of-child :last-child {
+    background-color: black;
+    color: white;
+}
+.of-child :first-child {
+    background-color: black;
+    color: white;
+}
+.of-child :nth-child(3) {
+    background-color: brown;
+}
